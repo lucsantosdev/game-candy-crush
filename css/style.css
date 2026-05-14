@@ -22,3 +22,40 @@ body {
     height: 50px;
     cursor: grab;
 }
+
+footer {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background-color: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    transition: transform 0.15s, background-color 0.2s, border-color 0.2s;
+}
+
+.footer-link:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.6);
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.footer-link.linkedin:hover { background-color: #0077b5; border-color: #0077b5; }
+.footer-link.github:hover   { background-color: #333;    border-color: #888; }
+.footer-link.email:hover    { background-color: #d44638; border-color: #d44638; }
+.footer-link.kofi:hover     { background-color: #ff5e5b; border-color: #ff5e5b; }
